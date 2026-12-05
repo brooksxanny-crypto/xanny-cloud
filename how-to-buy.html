@@ -29,8 +29,8 @@
     <div class="crumbs"><a href="index.html">Home</a><span>/</span><span>How to buy</span></div>
     <span class="eyebrow" style="color:var(--amber)">BUYER PATH / NO GUESSWORK</span>
     <h1>Four steps.<br>One key.</h1>
-    <p>Every product is sold through a Discord ticket until automated checkout is live. This is the exact path from picking a product to launching it.</p>
-    <div class="hero-cta"><a class="btn btn-primary" href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Open a ticket</a><a class="btn btn-ghost" href="#steps">See the steps</a></div>
+    <p>The store panel is the primary path. Run <span class="mono">/shop browse</span>, pick a plan, pay through the provider. The key is issued only after the provider webhook verifies signature, amount and currency.</p>
+    <div class="hero-cta"><a class="btn btn-primary" href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Join and run /shop browse</a><a class="btn btn-ghost" href="#steps">See the steps</a></div>
   </div></section>
 
   <section class="section" id="steps">
@@ -38,22 +38,22 @@
       <div class="section-head reveal"><div><span class="section-index">THE PATH</span><h2>Pick. Pay.<br>Receive.</h2></div><p>No account system, no checkout maze. The ticket is the order.</p></div>
       <div class="feature-grid">
         <div class="feature reveal"><div class="feature-icon">01</div><h3>Pick a product</h3><p>Use the product page and price. If you are unsure, say what you play or what you build; the ticket will route you.</p></div>
-        <div class="feature reveal"><div class="feature-icon">02</div><h3>Open a ticket</h3><p>Go to <span class="mono">#open-ticket</span>. Choose the product or type the name and plan. Do not paste a key in public.</p></div>
-        <div class="feature reveal"><div class="feature-icon">03</div><h3>Pay the quoted method</h3><p>Staff reply with the amount and payment method. Pay the exact amount, then send the reference or screenshot.</p></div>
-        <div class="feature reveal"><div class="feature-icon">04</div><h3>Receive and activate</h3><p>Key, ZIP or booking link is delivered in the ticket. For Cloud: apply, launch, then verify the status line.</p></div>
+        <div class="feature reveal"><div class="feature-icon">02</div><h3>Run /shop browse</h3><p>Open <span class="mono">#store</span> or run <span class="mono">/shop browse</span>. Pick the product and plan in the private picker.</p></div>
+        <div class="feature reveal"><div class="feature-icon">03</div><h3>Pay the provider</h3><p>Enter name and email. Press Pay now. Card checkout runs on Stripe or Paystack; the bot never sees your card.</p></div>
+        <div class="feature reveal"><div class="feature-icon">04</div><h3>Receive and activate</h3><p>After the signed webhook confirms payment, the bot DMs the key and download link and assigns the buyer role.</p></div>
       </div>
     </div>
   </section>
 
   <section class="section">
     <div class="container split">
-      <div class="reveal"><span class="section-index">DELIVERY</span><h2 style="font-size:clamp(36px,4.8vw,58px)">What lands,<br>and when.</h2><p>Most deliveries are manual and happen after payment confirmation. The times below are the target, not a guarantee during an update window.</p></div>
+      <div class="reveal"><span class="section-index">DELIVERY</span><h2 style="font-size:clamp(36px,4.8vw,58px)">Webhook in.<br>Key out.</h2><p>Key products deliver automatically after the provider webhook confirms payment. Services still use a booked slot.</p></div>
       <div class="detail-card reveal">
-        <div class="stat-line"><span>Xanny Cloud key</span><strong>5–30 min</strong></div>
-        <div class="stat-line"><span>OpenCode ZIP</span><strong>5–30 min</strong></div>
-        <div class="stat-line"><span>AI jailbreak pack</span><strong>5–30 min</strong></div>
-        <div class="stat-line"><span>LaunchKit source</span><strong>5–30 min</strong></div>
-        <div class="stat-line"><span>Ops Bot source</span><strong>5–30 min</strong></div>
+        <div class="stat-line"><span>Xanny Cloud key</span><strong>instant after paid</strong></div>
+        <div class="stat-line"><span>OpenCode ZIP</span><strong>instant after paid</strong></div>
+        <div class="stat-line"><span>AI jailbreak pack</span><strong>instant after paid</strong></div>
+        <div class="stat-line"><span>LaunchKit source</span><strong>instant after paid</strong></div>
+        <div class="stat-line"><span>Ops Bot source</span><strong>instant after paid</strong></div>
         <div class="stat-line"><span>Setup / recovery slot</span><strong>booked in ticket</strong></div>
         <div class="stat-line"><span>Support reply</span><strong>within 12 h</strong></div>
       </div>
@@ -63,7 +63,8 @@
   <section class="section" id="faq">
     <div class="container split"><div class="reveal"><span class="section-index">FAQ</span><h2 style="font-size:clamp(36px,4.8vw,58px)">Before<br>paying.</h2></div>
       <div class="faq reveal">
-        <details><summary>What payment methods?</summary><p>The method is quoted in the ticket. Pay only the exact amount and only to the method staff confirm. Keep the reference.</p></details>
+        <details><summary>Is there a ticket fallback?</summary><p>Yes. If the panel is down or the provider rejects checkout, open <span class="mono">#open-ticket</span> with the product and order token.</p></details>
+        <details><summary>What payment methods?</summary><p>Card through Stripe or Paystack. The checkout opens with the exact server amount. If the provider is unavailable, the ticket fallback quotes a method.</p></details>
         <details><summary>Can I use one key on two PCs?</summary><p>Cloud keys bind to one machine on first activation. Moving machines needs a reset or a replacement key.</p></details>
         <details><summary>Do I need a subscription for OpenCode?</summary><p>No. OpenCode and the AI packs are one-time files. You still need the AI client and its own plan or API key.</p></details>
         <details><summary>What if the product does not work?</summary><p>Open the same ticket with the exact error, log and system details. Reproducible defects are fixed, replaced or refunded per the refund policy.</p></details>
@@ -72,7 +73,7 @@
     </div>
   </section>
 
-  <section class="section"><div class="container"><div class="cta-panel reveal"><img src="assets/cloud.svg" alt=""><span class="eyebrow">READY</span><h2>Open the ticket.</h2><p>Name the product and plan. Staff handle the rest.</p><div class="hero-cta"><a class="btn btn-primary" href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Buy in Discord</a><a class="btn btn-ghost" href="affiliates.html">Earn 20%</a></div></div></div></section>
+  <section class="section"><div class="container"><div class="cta-panel reveal"><img src="assets/cloud.svg" alt=""><span class="eyebrow">READY</span><h2>Run /shop browse.</h2><p>Pick the product. The provider handles payment. The bot handles delivery.</p><div class="hero-cta"><a class="btn btn-primary" href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Open the store</a><a class="btn btn-ghost" href="affiliates.html">Earn 20%</a></div></div></div></section>
 </main>
 
 <footer class="footer"><div class="container"><div class="footer-grid">
