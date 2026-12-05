@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Smoking Xanax capsule">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#17171b"/>
+      <stop offset="1" stop-color="#07070a"/>
+    </radialGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".48" stop-color="#d7d7d7"/>
+      <stop offset=".52" stop-color="#8e8e94"/>
+      <stop offset="1" stop-color="#f1f1f1"/>
+    </linearGradient>
+    <filter id="smoke" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="clip">
+      <rect x="106" y="208" width="300" height="118" rx="59" transform="rotate(-18 256 267)"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" rx="64" fill="url(#bg)"/>
+  <circle cx="256" cy="270" r="176" fill="#ffffff" opacity=".035" filter="url(#soft)"/>
+  <g transform="rotate(-18 256 267)">
+    <rect x="106" y="208" width="300" height="118" rx="59" fill="url(#pill)"/>
+    <path d="M256 208v118" stroke="#3a3a40" stroke-width="5" opacity=".55"/>
+    <path d="M232 248h48M232 267h48M232 286h48" stroke="#4a4a52" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <rect x="106" y="208" width="300" height="118" rx="59" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <g clip-path="url(#clip)" opacity=".9">
+      <path d="M205 318c-8-34 22-44 12-70-8-22 12-34 26-28 14 6 6 24 24 28 18 4 24-20 42-10 16 9 0 30 10 50 7 14 2 22-8 30"
+            fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" filter="url(#smoke)" opacity=".28"/>
+      <path d="M205 318c-8-34 22-44 12-70-8-22 12-34 26-28 14 6 6 24 24 28 18 4 24-20 42-10 16 9 0 30 10 50 7 14 2 22-8 30"
+            fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".72"/>
+    </g>
+  </g>
+  <path d="M334 196c16-28 56-34 60-68 4-28-26-42-48-30-16 9-10 28-24 34-18 8-28-8-38 4"
+        fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round" filter="url(#smoke)" opacity=".18"/>
+  <path d="M334 196c16-28 56-34 60-68 4-28-26-42-48-30-16 9-10 28-24 34-18 8-28-8-38 4"
+        fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity=".45"/>
+</svg>

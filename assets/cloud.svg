@@ -1,5 +1,17 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 88" role="img" aria-label="Xanny Cloud mark">
-  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient></defs>
-  <path d="M22 70h72a22 22 0 0 0 2-44 32 32 0 0 0-60-5A24 24 0 0 0 22 70Z" fill="url(#g)"/>
-  <path d="M38 28l25 32m0-32L38 60" stroke="#08080a" stroke-width="8" stroke-linecap="round"/>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 96" role="img" aria-label="Smoking Xanax capsule">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#d0d0d0"/><stop offset="1" stop-color="#8d8d93"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="8" y="42" width="124" height="46" rx="23" transform="rotate(-14 70 65)"/></clipPath>
+  </defs>
+  <g transform="rotate(-14 70 65)">
+    <rect x="8" y="42" width="124" height="46" rx="23" fill="url(#p)"/>
+    <path d="M70 42v46" stroke="#3d3d43" stroke-width="2.5" opacity=".6"/>
+    <path d="M58 58h24M58 65h24M58 72h24" stroke="#48484e" stroke-width="1.8" stroke-linecap="round"/>
+    <g clip-path="url(#c)">
+      <path d="M48 86c-5-15 10-20 7-32 5-9 13-4 13 4 0 7 9 4 14 12 4 7-2 12-7 16" fill="none" stroke="#fff" stroke-width="4" opacity=".65"/>
+    </g>
+  </g>
+  <path d="M87 38c8-12 26-14 28-29 1-11-12-16-21-10-7 5-4 13-11 16-7 3-12-2-16 2" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/>
 </svg>

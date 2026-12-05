@@ -1,0 +1,88 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store - Xanny Cloud</title>
+  <meta name="description" content="Buy Xanny Cloud, OpenCode, AI jailbreak packs, LaunchKit and Ops Bot direct. Card checkout, instant key, DM delivery and buyer role.">
+  <meta name="theme-color" content="#07070a">
+  <link rel="canonical" href="https://brooksxanny-crypto.github.io/xanny-cloud/store.html">
+  <meta property="og:url" content="https://brooksxanny-crypto.github.io/xanny-cloud/store.html">
+  <meta property="og:title" content="Xanny Cloud Store">
+  <meta property="og:description" content="Card checkout. Instant key. Discord delivery. No ticket queue.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://brooksxanny-crypto.github.io/xanny-cloud/assets/og.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="container nav">
+  <a class="brand" href="index.html" aria-label="Xanny Cloud home"><img src="assets/logo.svg" alt="Xanny Cloud"></a>
+  <nav class="nav-links" id="nav" aria-label="Primary"><a href="index.html#products">Products</a><a href="index.html#plans">Plans</a><a href="store.html" aria-current="page">Store</a><a href="how-to-buy.html">How to buy</a><a href="affiliates.html">Affiliates</a><a href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Discord</a></nav>
+  <div class="nav-actions"><a class="btn btn-sm btn-primary" href="#catalogue">Browse</a><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+
+<main id="main">
+  <section class="page-hero"><div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><span>/</span><span>Store</span></div>
+    <span class="eyebrow" style="color:var(--amber)">DIRECT CHECKOUT / CARD</span>
+    <h1>Pay here.<br>Key lands.</h1>
+    <p>Choose a product, pick a plan, pay with PayPal or card. The signed webhook issues the key and attaches the ZIP by DM. Add your Discord ID for delivery and the buyer role; without it the key stays in the private order portal.</p>
+    <div class="hero-meta"><span>Server-side prices</span><span>Signed webhook</span><span>Revocable keys</span></div>
+  </div></section>
+
+  <section class="section" id="catalogue">
+    <div class="container">
+      <div class="section-head reveal"><div><span class="section-index">CATALOGUE</span><h2>Pick the<br>build.</h2></div><p id="store-status">Loading live stock…</p></div>
+      <div class="store-grid" id="store-grid"></div>
+      <div class="notice reveal" id="store-offline" hidden style="margin-top:20px"><b>Checkout is offline.</b> Send the plan and Discord ID in the <a class="violet" href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Discord store</a>, or use <a class="violet" href="https://paypal.me/ZandreBrooks113" target="_blank" rel="noopener">PayPal.me</a> with the order token.</div>
+    </div>
+  </section>
+
+  <section class="section"><div class="container split">
+    <div class="reveal"><span class="section-index">DELIVERY</span><h2 style="font-size:clamp(36px,4.8vw,58px)">What happens<br>after pay.</h2></div>
+    <div class="detail-card reveal">
+      <div class="stat-line"><span>Provider confirms</span><strong>signed webhook</strong></div>
+      <div class="stat-line"><span>Key issued</span><strong>automatic</strong></div>
+      <div class="stat-line"><span>Discord ID supplied</span><strong>DM + role</strong></div>
+      <div class="stat-line"><span>No Discord ID</span><strong>private portal</strong></div>
+      <div class="stat-line"><span>Refund window</span><strong>policy</strong></div>
+      <p class="plan-note" style="margin-top:16px">PayPal and Stripe handle payment. The bot never sees card data. Our <a class="text-link" href="legal/refunds.html">refund policy</a> applies.</p>
+    </div>
+  </div></section>
+</main>
+
+<dialog class="checkout-dialog" id="checkout">
+  <form method="dialog" class="checkout-form" id="checkout-form">
+    <div class="checkout-head"><div><span class="eyebrow">SECURE CHECKOUT</span><h2 id="checkout-title">Product</h2></div><button class="dialog-close" type="button" id="checkout-close" aria-label="Close">×</button></div>
+    <div class="checkout-plan" id="checkout-plan"></div>
+    <fieldset class="method-picker" id="method-picker">
+      <legend>Pay with</legend>
+      <div id="method-options"></div>
+    </fieldset>
+    <label>Name<input name="name" id="checkout-name" required maxlength="120" autocomplete="name"></label>
+    <label>Email<input name="email" id="checkout-email" type="email" required maxlength="200" autocomplete="email" placeholder="you@example.com"></label>
+    <label>Discord user ID <small>optional, for DM and role</small><input name="discord_id" id="checkout-discord" inputmode="numeric" pattern="[0-9]*" maxlength="24" placeholder="123456789012345678"></label>
+    <label>Coupon <small>optional</small><input name="coupon" id="checkout-coupon" maxlength="40"></label>
+    <label>Creator code <small>optional</small><input name="affiliate" id="checkout-affiliate" maxlength="40"></label>
+    <label class="honeypot">Website<input name="website" id="checkout-website" tabindex="-1" autocomplete="off"></label>
+    <div class="checkout-total"><span>Total</span><strong id="checkout-total">—</strong></div>
+    <button class="btn btn-primary btn-block" type="submit" id="checkout-submit">Pay now</button>
+    <p class="checkout-status" id="checkout-status" role="status"></p>
+    <p class="plan-note">By paying you accept the <a class="text-link" href="legal/terms.html">terms</a>. Digital delivery is final once sent except per the refund policy.</p>
+  </form>
+</dialog>
+
+
+<footer class="footer"><div class="container"><div class="footer-grid">
+  <div><img src="assets/logo.svg" alt="Xanny Cloud"><p>CODM bypass, AI jailbreaks, seller infrastructure and Discord ops.</p></div>
+  <div><h4>STORE</h4><ul><li><a href="index.html#products">Products</a></li><li><a href="store.html">Store</a></li><li><a href="how-to-buy.html">How to buy</a></li><li><a href="affiliates.html">Affiliates</a></li><li><a href="changelog.html">Changelog</a></li></ul></div>
+  <div><h4>INFO</h4><ul><li><a href="legal/terms.html">Terms</a></li><li><a href="legal/privacy.html">Privacy</a></li><li><a href="legal/refunds.html">Refunds</a></li></ul></div>
+</div><div class="footer-bottom"><span>© <span data-year></span> Xanny Cloud.</span><span>carrier locked / signal only</span></div></div></footer>
+<script src="assets/config.js"></script>
+<script src="assets/site.js" defer></script>
+<script src="assets/store.js" defer></script>
+</body></html>
+
+

@@ -18,6 +18,7 @@ No build step, no framework, no external fonts or CDNs.
 
 ```text
 index.html                    home / products / plans / how / compare / FAQ
+store.html                    live PayPal/card checkout
 how-to-buy.html               four-step buyer path, delivery and payment FAQ
 affiliates.html               20% creator program brief
 changelog.html                dated product and site changes

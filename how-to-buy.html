@@ -20,7 +20,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><div class="container nav">
   <a class="brand" href="index.html" aria-label="Xanny Cloud home"><img src="assets/logo.svg" alt="Xanny Cloud"></a>
-  <nav class="nav-links" id="nav" aria-label="Primary"><a href="index.html#products">Products</a><a href="index.html#plans">Plans</a><a href="affiliates.html">Affiliates</a><a href="how-to-buy.html" aria-current="page">How to buy</a><a href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Discord</a></nav>
+  <nav class="nav-links" id="nav" aria-label="Primary"><a href="index.html#products">Products</a><a href="store.html">Store</a><a href="index.html#plans">Plans</a><a href="affiliates.html">Affiliates</a><a href="how-to-buy.html" aria-current="page">How to buy</a><a href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Discord</a></nav>
   <div class="nav-actions"><a class="btn btn-sm btn-primary" href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Open ticket</a><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
 </div></header>
 
@@ -29,7 +29,7 @@
     <div class="crumbs"><a href="index.html">Home</a><span>/</span><span>How to buy</span></div>
     <span class="eyebrow" style="color:var(--amber)">BUYER PATH / NO GUESSWORK</span>
     <h1>Four steps.<br>One key.</h1>
-    <p>The store panel is the primary path. Run <span class="mono">/shop browse</span>, pick a plan, pay through the provider. The key is issued only after the provider webhook verifies signature, amount and currency.</p>
+    <p>The store panel is the primary path. Run <span class="mono">/shop browse</span>, pick a plan, pay through PayPal. The key is issued only after the provider webhook verifies signature, amount and currency.</p>
     <div class="hero-cta"><a class="btn btn-primary" href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Join and run /shop browse</a><a class="btn btn-ghost" href="#steps">See the steps</a></div>
   </div></section>
 
@@ -39,7 +39,7 @@
       <div class="feature-grid">
         <div class="feature reveal"><div class="feature-icon">01</div><h3>Pick a product</h3><p>Use the product page and price. If you are unsure, say what you play or what you build; the ticket will route you.</p></div>
         <div class="feature reveal"><div class="feature-icon">02</div><h3>Run /shop browse</h3><p>Open <span class="mono">#store</span> or run <span class="mono">/shop browse</span>. Pick the product and plan in the private picker.</p></div>
-        <div class="feature reveal"><div class="feature-icon">03</div><h3>Pay the provider</h3><p>Enter name and email. Press Pay now. Card checkout runs on Stripe or Paystack; the bot never sees your card.</p></div>
+        <div class="feature reveal"><div class="feature-icon">03</div><h3>Pay the provider</h3><p>Enter name and email. Press Pay now. PayPal handles card or balance; the bot never sees your card.</p></div>
         <div class="feature reveal"><div class="feature-icon">04</div><h3>Receive and activate</h3><p>After the signed webhook confirms payment, the bot DMs the key and download link and assigns the buyer role.</p></div>
       </div>
     </div>
@@ -63,8 +63,8 @@
   <section class="section" id="faq">
     <div class="container split"><div class="reveal"><span class="section-index">FAQ</span><h2 style="font-size:clamp(36px,4.8vw,58px)">Before<br>paying.</h2></div>
       <div class="faq reveal">
-        <details><summary>Is there a ticket fallback?</summary><p>Yes. If the panel is down or the provider rejects checkout, open <span class="mono">#open-ticket</span> with the product and order token.</p></details>
-        <details><summary>What payment methods?</summary><p>Card through Stripe or Paystack. The checkout opens with the exact server amount. If the provider is unavailable, the ticket fallback quotes a method.</p></details>
+        <details><summary>Is there a fallback?</summary><p>Yes. If checkout is down, open <span class="mono">#open-ticket</span> with the product and order token, or use <a class="text-link" href="https://paypal.me/ZandreBrooks113" target="_blank" rel="noopener">PayPal.me</a> and send the reference.</p></details>
+        <details><summary>What payment methods?</summary><p>PayPal checkout opens with the exact server amount. Card or PayPal balance both work. If the provider is unavailable, the ticket fallback quotes a method.</p></details>
         <details><summary>Can I use one key on two PCs?</summary><p>Cloud keys bind to one machine on first activation. Moving machines needs a reset or a replacement key.</p></details>
         <details><summary>Do I need a subscription for OpenCode?</summary><p>No. OpenCode and the AI packs are one-time files. You still need the AI client and its own plan or API key.</p></details>
         <details><summary>What if the product does not work?</summary><p>Open the same ticket with the exact error, log and system details. Reproducible defects are fixed, replaced or refunded per the refund policy.</p></details>
@@ -78,10 +78,12 @@
 
 <footer class="footer"><div class="container"><div class="footer-grid">
   <div><img src="assets/logo.svg" alt="Xanny Cloud"><p>CODM bypass, AI jailbreaks, seller infrastructure and Discord ops.</p></div>
-  <div><h4>STORE</h4><ul><li><a href="index.html#products">Products</a></li><li><a href="how-to-buy.html">How to buy</a></li><li><a href="affiliates.html">Affiliates</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Discord</a></li></ul></div>
+  <div><h4>STORE</h4><ul><li><a href="index.html#products">Products</a><a href="store.html">Store</a></li><li><a href="how-to-buy.html">How to buy</a></li><li><a href="affiliates.html">Affiliates</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="https://discord.gg/jAQHtYsn29" target="_blank" rel="noopener">Discord</a></li></ul></div>
   <div><h4>INFO</h4><ul><li><a href="legal/terms.html">Terms</a></li><li><a href="legal/privacy.html">Privacy</a></li><li><a href="legal/refunds.html">Refunds</a></li></ul></div>
 </div><div class="footer-bottom"><span>© <span data-year></span> Xanny Cloud.</span><span>carrier locked / signal only</span></div></div></footer>
 <script src="assets/site.js" defer></script></body></html>
+
+
 
 
 
