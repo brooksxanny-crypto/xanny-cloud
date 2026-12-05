@@ -287,6 +287,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   pointer-events: none;
 }
 .product-card.opencode::before { background: radial-gradient(520px 260px at 100% 0, rgba(200, 200, 200, .13), transparent 65%); }
+.product-card.launchkit { grid-column: 1 / -1; }
+.product-card.launchkit::before { background: radial-gradient(720px 300px at 90% 0, rgba(255, 255, 255, .1), transparent 65%); }
+.product-shot figcaption { padding: 10px 12px; border-top: 1px solid var(--line); }
 .product-top { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 18px; }
 .tag { padding: 6px 9px; border: 1px solid var(--line); border-radius: 6px; color: var(--violet); font: 700 9px/1 var(--mono); letter-spacing: .13em; }
 .tag.amber { color: var(--amber); border-color: rgba(200,200,200,.28); }
