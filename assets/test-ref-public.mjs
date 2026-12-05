@@ -10,6 +10,7 @@ await page.waitForTimeout(1500);
 console.log(JSON.stringify({
   ref: await page.inputValue('#checkout-affiliate'),
   products: await page.locator('article').count(),
+  methods: await page.locator('input[name="method"]').count(),
   errors,
 }));
 await browser.close();
