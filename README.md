@@ -2,6 +2,8 @@
 
 Static storefront for Xanny Cloud and Xanny OpenCode Jailbreak.
 
+**Live:** https://brooksxanny-crypto.github.io/xanny-cloud/
+
 ## Preview
 
 ```powershell
