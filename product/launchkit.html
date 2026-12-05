@@ -12,6 +12,12 @@
   <link rel="icon" href="../assets/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Product","name":"Xanny LaunchKit","description":"White-label storefront, signed licence keys, customer portal, affiliates and Discord delivery.","brand":{"@type":"Brand","name":"Xanny Cloud"},"offers":[{"@type":"Offer","price":"79","priceCurrency":"USD","name":"Self-hosted"},{"@type":"Offer","price":"199","priceCurrency":"USD","name":"Done-for-you"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to code?","acceptedAnswer":{"@type":"Answer","text":"No for the done-for-you tier. Self-hosted needs basic terminal and host comfort."}},{"@type":"Question","name":"Does it process cards?","acceptedAnswer":{"@type":"Answer","text":"No. It connects to a payment link and receives a signed webhook."}},{"@type":"Question","name":"Can I rebrand it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Name, logo, colours, copy and products. One deployment per licence."}},{"@type":"Question","name":"Can I resell it?","acceptedAnswer":{"@type":"Answer","text":"You can sell your own products through it. Reselling the source needs a reseller licence."}}]}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -26,7 +32,7 @@
     <div class="container">
       <div class="crumbs"><a href="../index.html">Home</a><span>/</span><span>LaunchKit</span></div>
       <span class="eyebrow" style="color:var(--amber)">SELLER INFRASTRUCTURE / SELF-HOSTED</span>
-      <h1>Sell the thing.<br>We handle the rest.</h1>
+      <h1>Sell the thing.<br>We handle the <span class="rotator" data-words="rest.|keys.|delivery.|chaos.">rest.</span></h1>
       <p>White-label storefront, checkout, signed licence keys, customer portal, affiliates and Discord delivery. Buyer orders, payment confirms, key issues, portal delivers. No manual DM queue.</p>
       <div class="hero-cta"><a class="btn btn-primary" href="https://discord.com/channels/1576678354927489296/1576679399590469642" target="_blank" rel="noopener">Buy - $79 self-hosted</a><a class="btn btn-ghost" href="#included">See what ships</a></div>
       <div class="hero-meta"><span>One deployment</span><span>White-label</span><span>Test suite included</span></div>
@@ -47,7 +53,7 @@
         </div>
       </div>
       <div class="reveal">
-        <div class="price-panel detail-card">
+        <div class="price-panel detail-card" id="buy">
           <span class="section-index">TWO TIERS</span>
           <div class="plan-price" style="margin-top:12px"><b>$79</b><span>self-hosted</span></div>
           <p style="margin:14px 0 8px">Source ZIP, deploy docs and one production licence.</p>
@@ -78,8 +84,8 @@
     <div class="container">
       <div class="section-head reveal"><div><span class="section-index">SCREENS</span><h2>Real pages,<br>not renders.</h2></div><p>Captured from the running build at 1440px and 390px. Monochrome by design.</p></div>
       <div class="detail-grid">
-        <figure class="product-shot reveal"><img src="../assets/preview-store.jpg" alt="LaunchKit storefront" loading="lazy"><figcaption class="plan-note">Public storefront</figcaption></figure>
-        <figure class="product-shot reveal"><img src="../assets/preview-admin.jpg" alt="LaunchKit admin dashboard" loading="lazy"><figcaption class="plan-note">Revenue and order control room</figcaption></figure>
+        <figure class="product-shot reveal"><picture><source srcset="../assets/preview-store.webp" type="image/webp"><img src="../assets/preview-store.jpg" alt="LaunchKit storefront" loading="lazy" width="1200" height="3565"></picture><figcaption class="plan-note">Public storefront</figcaption></figure>
+        <figure class="product-shot reveal"><picture><source srcset="../assets/preview-admin.webp" type="image/webp"><img src="../assets/preview-admin.jpg" alt="LaunchKit admin dashboard" loading="lazy" width="1200" height="900"></picture><figcaption class="plan-note">Revenue and order control room</figcaption></figure>
       </div>
     </div>
   </section>
@@ -98,7 +104,7 @@
 7  Run the test order<br>
 8  <span class="violet">sh run.sh</span>
         </div>
-        <p class="plan-note" style="margin-top:14px">Test suite: 13 cases. Health check: /health. Admin: /admin/login.</p>
+        <p class="plan-note" style="margin-top:14px">Test suite: 19 cases. Health check: /health. Admin: /admin/login.</p>
       </div>
     </div>
   </section>
@@ -118,6 +124,12 @@
   </section>
 
   <section class="section"><div class="container"><div class="cta-panel reveal"><img src="../assets/cloud.svg" alt=""><span class="eyebrow" style="color:var(--amber)">SELLER INFRASTRUCTURE</span><h2>Stop selling from a queue.</h2><p>$79 self-hosted or $199 done-for-you. Source ZIP, licence and deploy docs.</p><div class="hero-cta"><a class="btn btn-primary" href="https://discord.com/channels/1576678354927489296/1576679399590469642" target="_blank" rel="noopener">Open a ticket</a><a class="btn btn-ghost" href="opencode.html">OpenCode runtime</a></div></div></div></section>
+
+  <div class="buy-dock" data-buy-dock>
+    <div><b>$79</b><small>self-hosted · one-time</small></div>
+    <button class="btn btn-primary" type="button" data-buy-jump>See tiers</button>
+  </div>
+
 </main>
 
 <footer class="footer"><div class="container"><div class="footer-grid">

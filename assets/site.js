@@ -40,6 +40,38 @@
 
   import('./smoke.js').catch(() => {});
 
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  document.querySelectorAll('[data-words]').forEach((el) => {
+    const words = el.dataset.words.split('|').map((word) => word.trim()).filter(Boolean);
+    if (reduced || words.length < 2) return;
+    let index = 0;
+    setInterval(() => {
+      el.classList.add('swap');
+      setTimeout(() => {
+        index = (index + 1) % words.length;
+        el.textContent = words[index];
+        el.classList.remove('swap');
+      }, 260);
+    }, 3400);
+  });
+
+  const dock = document.querySelector('[data-buy-dock]');
+  if (dock) {
+    const target = document.querySelector('#buy');
+    const toggle = () => {
+      const pastHero = window.scrollY > 520;
+      const rect = target?.getBoundingClientRect();
+      const formVisible = rect && rect.top < window.innerHeight - 120 && rect.bottom > 120;
+      dock.classList.toggle('visible', pastHero && !formVisible);
+    };
+    toggle();
+    window.addEventListener('scroll', toggle, { passive: true });
+    dock.querySelector('[data-buy-jump]')?.addEventListener('click', () => {
+      target?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+    });
+  }
+
   document.querySelectorAll('[data-copy]').forEach((button) => {
     button.addEventListener('click', async () => {
       try {
