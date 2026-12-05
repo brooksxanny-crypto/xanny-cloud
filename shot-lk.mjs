@@ -1,4 +1,4 @@
-import { chromium } from "playwright";
+﻿import { chromium } from "playwright";
 import fs from "fs";
 
 const out = "C:/Users/Zandre/Desktop/Xanny LaunchKit/assets";
@@ -30,7 +30,7 @@ await shot(page, "preview-store");
 await page.goto("http://127.0.0.1:5055/p/opencode-packs", { waitUntil: "networkidle" });
 await shot(page, "preview-packs");
 
-await page.goto("http://127.0.0.1:5055/order/a1Z-kBEH0FdjGcyYm2e463Yb", { waitUntil: "networkidle" });
+await page.goto("http://127.0.0.1:5055/order/w9kBw2vaWeRPrk41qMN8QYAa", { waitUntil: "networkidle" });
 await shot(page, "preview-portal");
 
 await page.goto("http://127.0.0.1:5055/admin/login", { waitUntil: "networkidle" });
