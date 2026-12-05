@@ -1,6 +1,6 @@
 # Xanny Cloud Website
 
-Static storefront for Xanny Cloud and Xanny OpenCode Jailbreak.
+Static storefront for Xanny Cloud, OpenCode, AI Jailbreak Packs, LaunchKit and Ops Bot.
 
 **Live:** https://brooksxanny-crypto.github.io/xanny-cloud/
 
@@ -18,8 +18,14 @@ No build step, no framework, no external fonts or CDNs.
 
 ```text
 index.html                    home / products / plans / how / compare / FAQ
-product/xanny-cloud.html      CODM bypass detail + plans
-product/opencode.html         OpenCode $30 one-time detail
+how-to-buy.html               four-step buyer path, delivery and payment FAQ
+affiliates.html               20% creator program brief
+changelog.html                dated product and site changes
+product/xanny-cloud.html      CODM bypass detail + $3/$10/$25/$45 plans
+product/opencode.html         OpenCode $100 / Complete $139 detail
+product/jailbreak-packs.html  AI pack catalogue + $49 bundle
+product/launchkit.html        LaunchKit $79 / $199 detail
+product/ops-bot.html          Ops Bot $19/mo / $149 lifetime detail
 legal/terms.html              terms + disclaimer
 legal/privacy.html            privacy
 legal/refunds.html            refund policy

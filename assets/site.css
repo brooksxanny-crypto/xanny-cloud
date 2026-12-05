@@ -416,6 +416,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .crumbs a:hover { color: var(--text); }
 .detail-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 50px; align-items: start; }
 .detail-card { padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.stat-line { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.stat-line:last-child { border-bottom: 0; }
+.stat-line strong { color: var(--text); font: 600 11px/1 var(--mono); letter-spacing: .04em; white-space: nowrap; }
 .detail-card h3 { font-size: 24px; }
 .detail-card ul { display: grid; gap: 10px; }
 .detail-card li { display: flex; gap: 8px; color: var(--muted); font-size: 13px; }
