@@ -53,14 +53,16 @@ storefront channels and the server description.
 
 ## Brand
 
-- Background `#07050c`
-- Violet `#b388ff`
-- Pink `#ff4fd8`
-- Mint `#8bf0b0`
+- Background `#07070a`
+- Text `#f5f5f5`
+- Muted `#b4b4b4`
+- Dim `#7a7a7a`
 - Display: Bahnschrift / Segoe UI Variable Display
 - Mono: Cascadia Mono / Consolas
-- Logo: `assets/logo.svg`
+- Logo: `assets/logo.svg` (white-on-black)
 - Social card: `assets/og.png` (1200x630)
+- Smoke: canvas engine in `assets/smoke.js`, static fallback for reduced motion
+- Grain: procedural SVG noise overlay
 
 ## Files
 

@@ -2,8 +2,8 @@
   "name": "Xanny Cloud",
   "short_name": "Xanny Cloud",
   "description": "CODM emulator bypass and OpenCode carrier runtime.",
-  "theme_color": "#07050c",
-  "background_color": "#07050c",
+  "theme_color": "#07070a",
+  "background_color": "#07070a",
   "display": "standalone",
   "icons": [
     { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
