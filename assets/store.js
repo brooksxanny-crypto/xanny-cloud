@@ -1,6 +1,11 @@
 (() => {
   const cfg = window.XANNY_CONFIG || {};
   const base = (cfg.storeBase || localStorage.getItem("xanny_store_base") || "").replace(/\/$/, "");
+  const params = new URLSearchParams(location.search);
+  const ref = (params.get("ref") || "").trim();
+  if (ref) localStorage.setItem("xanny_ref", ref);
+  const refField = document.getElementById("checkout-affiliate");
+  if (refField && !refField.value) refField.value = ref || localStorage.getItem("xanny_ref") || "";
   const grid = document.getElementById("store-grid");
   const status = document.getElementById("store-status");
   const offline = document.getElementById("store-offline");
@@ -105,7 +110,8 @@
       email: document.getElementById("checkout-email").value.trim(),
       discord_id: document.getElementById("checkout-discord").value.trim(),
       coupon: document.getElementById("checkout-coupon").value.trim(),
-      affiliate: document.getElementById("checkout-affiliate").value.trim(),
+      affiliate: document.getElementById("checkout-affiliate").value.trim()
+        || localStorage.getItem("xanny_ref") || "",
       website: document.getElementById("checkout-website").value.trim(),
       method: document.querySelector('input[name="method"]:checked')?.value || "paypal"
     };
