@@ -7,3 +7,14 @@ assets/test-quick.mjs
 assets/check-css.mjs
 assets/check-links.py
 assets/make_social.py
+assets/make_emojis.py
+assets/make_og_mono.py
+assets/check-mono.mjs
+assets/check-css.mjs
+assets/smoke-check.mjs
+assets/overflow.mjs
+assets/fix_encoding.py
+assets/fix_css.py
+assets/boost_smoke.py
+assets/emojis/
+assets/head/

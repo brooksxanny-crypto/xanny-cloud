@@ -38,6 +38,8 @@
     el.textContent = new Date().getFullYear();
   });
 
+  import('./smoke.js').catch(() => {});
+
   document.querySelectorAll('[data-copy]').forEach((button) => {
     button.addEventListener('click', async () => {
       try {
